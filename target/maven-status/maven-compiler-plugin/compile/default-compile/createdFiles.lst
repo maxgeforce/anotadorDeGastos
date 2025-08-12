@@ -1,0 +1,12 @@
+backend\Controller\logInController.class
+view\UserSession.class
+com\mycompany\anotadorgastos\AnotadorGastos$1.class
+backend\clienteDTO.class
+view\ExcelLikePanel.class
+backend\gastosDTO.class
+backend\gastosDAO.class
+backend\outputDTO.class
+view\GastosTableModel.class
+view\LoginPanel.class
+backend\clientDAO.class
+com\mycompany\anotadorgastos\AnotadorGastos.class
